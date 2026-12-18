@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Share your class schedule · EUBS Management Consulting Club</title>
+<meta name="description" content="Upload your class schedule so we can find a matchmaking slot that works for everyone.">
+<link rel="icon" href="../mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Marcellus&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF3EA;--paper:#FFFDF9;--plum:#3B1F2B;--pm:#523841;--cherry:#8C1240;--dk:#4A0C24;--gold:#D9A84E;--lg:#F3D9A0;--line:#EBD3C4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--plum);font:16px/1.55 Mulish,system-ui,sans-serif}
+.top{background:radial-gradient(120% 140% at 50% 0%,#6A1433 0%,var(--dk) 70%);padding:34px 16px 30px;text-align:center}
+.top img{width:min(100%,520px);height:auto;display:block;margin:0 auto}
+.bar{background:var(--cherry);color:var(--cream);text-align:center;font-family:Marcellus,serif;letter-spacing:.06em;font-size:14px;padding:9px 16px}
+.bar span{color:var(--lg);margin:0 8px}
+main{max-width:720px;margin:0 auto;padding:30px 16px 50px}
+h1{font-family:Marcellus,serif;font-weight:400;color:var(--cherry);font-size:clamp(32px,6vw,44px);line-height:1.08;margin:0 0 10px}
+.lead{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;line-height:1.35;color:var(--pm);margin:0 0 22px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;font-size:15.5px}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--cherry);color:var(--cream);font-family:Marcellus,serif;font-size:15px;margin-top:-2px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:14px 10px 4px;box-shadow:0 1px 0 rgba(74,12,36,.04),0 10px 30px -18px rgba(74,12,36,.35)}
+.card iframe{display:block;width:100%;border:0;min-height:520px}
+.note{border-left:3px solid var(--gold);background:#FFF6E6;border-radius:0 14px 14px 0;padding:12px 16px;font-size:14.5px;margin:18px 0 0}
+footer{text-align:center;font-family:Cinzel,serif;font-weight:600;font-size:13px;letter-spacing:.08em;color:var(--cherry);padding:0 16px 40px}
+footer img{width:84px;display:block;margin:0 auto 10px}
+@media(max-width:520px){.card{border-radius:18px;padding:10px 4px 2px}.top{padding:24px 12px 20px}}
+</style>
+</head>
+<body>
+<div class="top"><img src="../emblem.png" alt="EUBS Management Consulting Club crest"></div>
+<div class="bar">Matchmaking session<span>◆</span>11 to 15 January 2027</div>
+<main>
+  <h1>Share your class schedule</h1>
+  <p class="lead">Help us find the one hour in January that works for everyone.</p>
+  <ol class="steps">
+    <li>Find the timetable PDF the school sent you for next semester.</li>
+    <li>Add your name and upload it below. A screenshot works too.</li>
+    <li>We line up everyone's free time and share the session slot before 11 January.</li>
+  </ol>
+  <div class="card">
+    <iframe data-tally-src="https://tally.so/embed/jeMEb4?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" title="Upload your class schedule"></iframe>
+  </div>
+  <p class="note">Your schedule is only used to find a time that suits the group. Only the Peer Advisors see it.</p>
+</main>
+<footer><img src="../mark.png" alt="">EUBS Management Consulting Club</footer>
+<script src="https://tally.so/widgets/embed.js" async onload="Tally.loadEmbeds()"></script>
+<script>setTimeout(function(){document.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(function(e){e.src=e.dataset.tallySrc})},2500)</script>
+</body>
+</html>
